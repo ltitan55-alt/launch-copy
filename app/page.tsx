@@ -110,6 +110,16 @@ export default function Home() {
         <div className="privacy"><span /> 100% local · no login · no data collection</div>
       </header>
 
+      <aside className="afdian-verification" aria-label="爱发电创作者认证链接">
+        <div>
+          <strong>爱发电官方创作者认证</strong>
+          <span>Launch Copy 已入驻爱发电，本网站为该创作者项目官网。</span>
+        </div>
+        <a href="https://ifdian.net/a/launchcopytool" target="_blank" rel="noreferrer">
+          访问爱发电主页 · ifdian.net/a/launchcopytool
+        </a>
+      </aside>
+
       <section className="hero" id="top">
         <div>
           <p className="eyebrow">THE STORE-PAGE WORKBENCH FOR INDIE DEVS</p>
@@ -198,7 +208,7 @@ export default function Home() {
       <footer>
         <span>LAUNCH COPY v1.0</span>
         <a href="https://ifdian.net/a/launchcopytool" target="_blank" rel="noreferrer">
-          Launch Copy 已入驻爱发电 · 官方创作者主页
+          Launch Copy 已入驻爱发电 · ifdian.net/a/launchcopytool
         </a>
         <span>Runs entirely in your browser. Your ideas stay yours.</span>
       </footer>

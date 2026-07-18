@@ -195,7 +195,13 @@ export default function Home() {
         </ol>
       </section>
 
-      <footer><span>LAUNCH COPY v1.0</span><span>Runs entirely in your browser. Your ideas stay yours.</span></footer>
+      <footer>
+        <span>LAUNCH COPY v1.0</span>
+        <a href="https://ifdian.net/a/launchcopytool" target="_blank" rel="noreferrer">
+          Launch Copy 已入驻爱发电 · 官方创作者主页
+        </a>
+        <span>Runs entirely in your browser. Your ideas stay yours.</span>
+      </footer>
     </main>
   );
 }

@@ -125,6 +125,12 @@ export default function Home() {
           <p className="eyebrow">THE STORE-PAGE WORKBENCH FOR INDIE DEVS</p>
           <h1>Turn game ideas into<br /><em>copy that gets clicked.</em></h1>
           <p className="hero-copy">Generate a sharp one-liner, store description, feature list, tags, and launch post in under two minutes—without an API key.</p>
+          <div className="hero-cta">
+            <a className="primary-link" href="#generator">Try the free Lite version</a>
+            <a className="secondary-link" href="https://ifdian.net/item/c4a5cd76830d11f1b9d45254001e7c00" target="_blank" rel="noreferrer">
+              Get Launch Copy v1.0 · ¥59
+            </a>
+          </div>
         </div>
         <div className="hero-stats" aria-label="Product features">
           <div><strong>5</strong><span>assets in one pass</span></div>
@@ -133,7 +139,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="workspace" aria-label="Copy generator">
+      <section className="workspace" id="generator" aria-label="Copy generator">
         <div className="panel input-panel">
           <div className="panel-head">
             <div><span className="step">01</span><h2>Describe your game</h2></div>
@@ -192,6 +198,28 @@ export default function Home() {
             <div className="result-label"><span>LAUNCH POST</span><small>X · Bluesky · Mastodon</small></div>
             <pre>{result.social}</pre>
           </article>
+        </div>
+      </section>
+
+      <section className="upgrade" id="upgrade">
+        <div className="upgrade-copy">
+          <p className="eyebrow">FREE TO TRY · ONE-TIME UPGRADE</p>
+          <h2>Start with Lite. Upgrade when the launch gets real.</h2>
+          <p>Use the free generator above for a quick first draft. The full offline toolkit adds the reusable assets you need to finish a store page and announce the launch without starting from a blank document.</p>
+          <a className="primary-link" href="https://ifdian.net/item/c4a5cd76830d11f1b9d45254001e7c00" target="_blank" rel="noreferrer">
+            Get the full offline toolkit · ¥59
+          </a>
+          <small>One-time purchase · automatic delivery · no subscription · no manual support required</small>
+        </div>
+        <div className="compare" aria-label="Lite and full version comparison">
+          <div className="compare-head"><span>What you get</span><strong>Lite</strong><strong>Full v1.0</strong></div>
+          <div><span>English one-liner</span><b>✓</b><b>✓</b></div>
+          <div><span>Store description</span><b>✓</b><b>✓</b></div>
+          <div><span>Feature list, tags & launch post</span><b>✓</b><b>✓</b></div>
+          <div><span>Punchy, Cinematic & Cozy tones</span><b>—</b><b>✓</b></div>
+          <div><span>40 launch-hook templates</span><b>—</b><b>✓</b></div>
+          <div><span>Store-page shipping checklist</span><b>—</b><b>✓</b></div>
+          <div><span>Chinese guide & zero-support FAQ</span><b>—</b><b>✓</b></div>
         </div>
       </section>
 

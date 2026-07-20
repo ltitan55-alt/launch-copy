@@ -1,5 +1,14 @@
 # Launch Copy
 
+## 爱发电官方创作者认证
+
+**Launch Copy 已入驻爱发电，本 GitHub 仓库为 Launch Copy 官方项目页面。**
+
+- 爱发电创作者主页：[ifdian.net/a/launchcopytool](https://ifdian.net/a/launchcopytool)
+- 项目演示：[launch-copy-workbench.lntitangpt.chatgpt.site](https://launch-copy-workbench.lntitangpt.chatgpt.site)
+
+---
+
 Launch Copy turns a game concept into editable English store-page copy in under two minutes. It runs entirely in the browser: no account, subscription, API key, or game-data upload.
 
 ## What the free Lite version generates

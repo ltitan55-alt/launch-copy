@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Launch Copy Lite — Free Indie Game One-Liner Generator</title>
+  <style>
+    :root{--ink:#f5f1e8;--muted:#aaa69d;--bg:#11110f;--panel:#191916;--line:#363630;--orange:#ff6b35;--yellow:#ffc857}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,Arial,sans-serif}button,input,textarea{font:inherit}.top{min-height:64px;border-bottom:1px solid var(--line);padding:12px 4vw;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.09em}.brand b{background:var(--yellow);color:#111;padding:9px;margin-right:10px}.safe{color:var(--muted);font:11px ui-monospace,monospace}.hero{max-width:1080px;margin:auto;padding:58px 4vw 38px}.eyebrow{color:var(--yellow);font:700 11px ui-monospace,monospace;letter-spacing:.12em}.hero h1{font-size:clamp(40px,6vw,68px);line-height:1;letter-spacing:-.05em;margin:14px 0}.hero h1 em{font-style:normal;color:var(--orange)}.hero p{color:#c7c2b7;max-width:680px;font-size:17px}.app{max-width:1080px;margin:0 auto 32px;border:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;background:#151512}.panel:first-child{border-right:1px solid var(--line)}.head{min-height:68px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:16px 20px}.head h2{font-size:15px;margin:0}.step{color:var(--orange);font:11px ui-monospace,monospace;border:1px solid #6c3825;padding:5px 7px;margin-right:10px}.form{padding:20px;display:grid;gap:15px}label,fieldset{border:0;padding:0;margin:0;color:#bbb7ad;display:grid;gap:7px;font:11px ui-monospace,monospace}input,textarea{width:100%;border:1px solid var(--line);background:#0e0e0c;color:var(--ink);padding:11px;outline:none;resize:vertical}input:focus,textarea:focus{border-color:var(--orange)}.tones{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}.tones button{border:0;border-right:1px solid var(--line);background:#0e0e0c;color:#777;padding:11px 4px;font:10px ui-monospace,monospace;text-transform:uppercase;cursor:pointer}.tones button:last-child{border:0}.tones .on{background:var(--yellow);color:#111}.output{background:#0e0e0c;padding-bottom:20px}.card{margin:18px 20px 0;padding:20px;border:1px solid var(--line);background:#151512}.card:first-of-type{border-left:4px solid var(--orange)}.label{color:var(--yellow);font:10px ui-monospace,monospace;letter-spacing:.1em;margin-bottom:12px}.card .one{font-size:20px;color:var(--ink);margin:0}.card p{color:#cbc6bc}.upgrade{max-width:1080px;margin:0 auto 56px;padding:28px;border:1px solid #6c3825;background:#1c1511;display:grid;grid-template-columns:1fr auto;align-items:center;gap:24px}.upgrade h2{margin:0 0 7px;font-size:22px}.upgrade p{margin:0;color:#c7c2b7}.buy{display:grid;gap:9px}.upgrade a{display:inline-block;background:var(--orange);color:#111;text-decoration:none;font-weight:800;padding:13px 18px;white-space:nowrap;text-align:center}.upgrade a.alt{background:transparent;color:var(--yellow);border:1px solid var(--yellow)}.foot{border-top:1px solid var(--line);padding:24px 4vw;color:#696861;text-align:center;font:10px ui-monospace,monospace}@media(max-width:760px){.app{grid-template-columns:1fr;margin:0 12px 24px}.panel:first-child{border-right:0;border-bottom:1px solid var(--line)}.upgrade{margin:0 12px 42px;grid-template-columns:1fr}.upgrade a{text-align:center}.safe{display:none}}
+  </style>
+</head>
+<body>
+  <header class="top"><div class="brand"><b>LC</b>LAUNCH COPY LITE</div><div class="safe">Free · 100% local · no login · no data collection</div></header>
+  <section class="hero"><div class="eyebrow">FREE ONE-LINER GENERATOR FOR INDIE DEVS</div><h1>Explain your game<br><em>in one clear sentence.</em></h1><p>Turn a genre, core mechanic, and mood into a sharper English store-page hook. Everything runs in your browser.</p></section>
+  <main class="app">
+    <section class="panel">
+      <div class="head"><h2><span class="step">01</span>Describe your game</h2></div>
+      <div class="form">
+        <label>Game title<input id="title" value="Mothlight Station"></label>
+        <label>Genre<input id="genre" value="narrative puzzle adventure"></label>
+        <label>Core mechanic<textarea id="mechanic" rows="3">rotate abandoned rooms to redirect beams of moonlight</textarea></label>
+        <label>Mood & atmosphere<input id="mood" value="melancholic, mysterious, and quietly hopeful"></label>
+        <fieldset><legend>Tone</legend><div class="tones"><button data-tone="punchy">Punchy</button><button data-tone="cinematic" class="on">Cinematic</button><button data-tone="cozy">Cozy</button></div></fieldset>
+      </div>
+    </section>
+    <section class="panel output">
+      <div class="head"><h2><span class="step">02</span>Your free result</h2></div>
+      <article class="card"><div class="label">ONE-LINER</div><p class="one" id="one"></p></article>
+      <article class="card"><div class="label">POSITIONING CHECK</div><p id="check"></p></article>
+      <article class="card"><div class="label">NEXT EDIT</div><p id="edit"></p></article>
+    </section>
+  </main>
+  <section class="upgrade"><div><h2>Need the complete store page?</h2><p>Launch Copy v1.0 adds a full store description, three feature bullets, tags, launch posts, text download, 40 promotional hooks, and a publishing checklist.</p></div><div class="buy"><a href="https://ifdian.net/item/c4a5cd76830d11f1b9d45254001e7c00?utm_source=github_pages&utm_medium=referral&utm_campaign=v1_launch" target="_blank" rel="noopener">Buy on AFDIAN · ¥59</a><a class="alt" href="https://mbd.pub/o/bread/YZaUlZpqZg==?utm_source=github_pages&utm_medium=referral&utm_campaign=v1_launch" target="_blank" rel="noopener">面包多购买 · ¥59</a></div></section>
+  <footer class="foot">LAUNCH COPY LITE · Free to share · Your game ideas stay on your device.</footer>
+  <script>
+    let tone='cinematic';
+    const words={punchy:'A direct hook that leads with the player action.',cinematic:'A mood-led hook that still names the player action.',cozy:'A gentle hook focused on mood and invitation.'};
+    const ids=['title','genre','mechanic','mood'];
+    const val=(id,fallback)=>document.getElementById(id).value.trim()||fallback;
+    function build(){
+      const title=val('title','Your Game'),genre=val('genre','indie game'),mechanic=val('mechanic','explore a distinctive core mechanic'),mood=val('mood','memorable');
+      const leads={punchy:`${title} is a ${genre} where you ${mechanic}—and every decision changes what comes next.`,cinematic:`${title} is a ${mood} ${genre} where you ${mechanic}.`,cozy:`Settle into ${title}, a ${mood} ${genre} about learning to ${mechanic}.`};
+      document.getElementById('one').textContent=leads[tone];
+      document.getElementById('check').textContent=words[tone];
+      document.getElementById('edit').textContent=mechanic.length<28?'Make the core mechanic more concrete: name the player’s main verb and what it changes.':'Replace any broad adjective with one visible or playable detail.';
+    }
+    ids.forEach(id=>document.getElementById(id).addEventListener('input',build));
+    document.querySelectorAll('[data-tone]').forEach(btn=>btn.addEventListener('click',()=>{tone=btn.dataset.tone;document.querySelectorAll('[data-tone]').forEach(x=>x.classList.toggle('on',x===btn));build()}));
+    build();
+  </script>
+</body>
+</html>
+
+

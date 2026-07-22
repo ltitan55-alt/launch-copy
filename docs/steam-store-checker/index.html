@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Steam Store Page Checker Lite｜免费离线商店页检查器</title>
+  <meta name="description" content="在本地浏览器中检查英文 Steam 商店页是否说清玩家动作、差异点和功能收益。无需登录，不上传游戏资料。">
+  <style>
+    :root{--bg:#0f100e;--panel:#181916;--line:#35372f;--ink:#f3efe5;--muted:#aaa79d;--orange:#ff6b35;--yellow:#ffc857;--green:#75d18b;--red:#ff8470}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,Arial,sans-serif}button,input,textarea{font:inherit}.top{padding:18px 4vw;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:18px}.brand{font-weight:800;letter-spacing:.08em}.brand b{background:var(--orange);color:#111;padding:8px;margin-right:9px}.safe{color:var(--green);font:11px ui-monospace,monospace}.hero{max-width:1180px;margin:auto;padding:58px 4vw 34px}.eyebrow,.label{color:var(--yellow);font:700 11px ui-monospace,monospace;letter-spacing:.1em}.hero h1{font-size:clamp(42px,6vw,72px);line-height:.98;letter-spacing:-.05em;margin:14px 0}.hero h1 em{font-style:normal;color:var(--orange)}.hero p{max-width:760px;color:#c7c3b8;font-size:17px}.examples{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.examples button,.actions button{border:1px solid var(--line);background:#171813;color:var(--ink);padding:10px 13px;cursor:pointer}.examples button:hover,.actions button:hover{border-color:var(--yellow);color:var(--yellow)}.grid{max-width:1180px;margin:0 auto 60px;display:grid;grid-template-columns:.95fr 1.05fr;border:1px solid var(--line);background:#141511}.panel{padding:24px}.panel:first-child{border-right:1px solid var(--line)}h2{font-size:20px;margin:0 0 22px}.form{display:grid;gap:15px}label{display:grid;gap:7px;color:#bbb8ad;font:11px ui-monospace,monospace}input,textarea{width:100%;background:#0c0d0b;border:1px solid var(--line);color:var(--ink);padding:12px;outline:none;resize:vertical}input:focus,textarea:focus{border-color:var(--orange)}.features{display:grid;gap:8px}.run{width:100%;border:0;background:var(--orange);color:#111;font-weight:800;padding:14px;cursor:pointer;margin-top:4px}.scoreline{display:flex;align-items:end;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:20px}.score{font:800 58px/1 ui-monospace,monospace;color:var(--yellow)}.grade{color:var(--muted)}.meter{height:8px;background:#2a2b26;margin:18px 0 24px}.meter span{display:block;height:100%;background:linear-gradient(90deg,var(--orange),var(--yellow),var(--green));width:0;transition:width .35s}.result{border:1px solid var(--line);padding:17px;margin:12px 0;background:#11120f}.result strong{display:block;margin-bottom:6px}.result p{margin:0;color:#bbb8ae}.result.ok{border-left:4px solid var(--green)}.result.warn{border-left:4px solid var(--red)}.checklist{margin-top:18px;padding:18px;border:1px dashed #525448;color:#c6c2b7}.checklist ul{margin:10px 0 0;padding-left:20px}.actions{display:flex;gap:8px;margin-top:16px}.privacy{max-width:1180px;margin:-32px auto 48px;padding:18px 4vw;border:1px solid #31523a;background:#122117;color:#bcd9c2}.privacy strong{color:var(--green)}footer{text-align:center;border-top:1px solid var(--line);padding:26px;color:#77746d;font:10px ui-monospace,monospace}@media(max-width:800px){.grid{grid-template-columns:1fr;margin:0 12px 52px}.panel:first-child{border-right:0;border-bottom:1px solid var(--line)}.safe{display:none}.hero{padding-top:42px}.privacy{margin:-28px 12px 40px}}
+  </style>
+</head>
+<body>
+  <header class="top"><div class="brand"><b>SC</b>STEAM STORE PAGE CHECKER LITE</div><div class="safe">100% 本地运行 · 不登录 · 不上传资料</div></header>
+  <section class="hero"><div class="eyebrow">FREE OFFLINE CHECKER FOR INDIE DEVS</div><h1>你的商店页说清了<br><em>玩家到底做什么吗？</em></h1><p>粘贴英文 Steam 商店页草稿，检查玩家动作、差异点、空泛形容词、功能收益和段落结构。结果只在当前浏览器中生成。</p><div class="examples"><button data-case="moth">案例：叙事解谜</button><button data-case="chef">案例：合作烹饪</button><button data-case="colony">案例：殖民模拟</button></div></section>
+  <main class="grid">
+    <section class="panel"><h2><span class="label">01</span> 填写商店页草稿</h2><div class="form">
+      <label>游戏名称<input id="title" value="Mothlight Station"></label>
+      <label>一句话介绍<textarea id="pitch" rows="3">An immersive and unique puzzle adventure in a beautifully crafted world.</textarea></label>
+      <label>About This Game 正文<textarea id="about" rows="8">Rotate abandoned rooms to redirect beams of moonlight. Reveal hidden passages, study objects left behind, and piece together the station's final night. A focused 2–3 hour mystery with no combat.</textarea></label>
+      <label>功能点（每行一条）<textarea id="features" rows="5">Rotate rooms to reshape every puzzle
+Follow a wordless story told through light and sound
+Finish a focused mystery in 2–3 hours</textarea></label>
+      <label>目标玩家<input id="audience" value="Players who enjoy compact atmospheric puzzle adventures"></label>
+      <label>平台<input id="platform" value="Windows, macOS and Steam Deck"></label>
+      <button class="run" id="run">检查商店页</button>
+    </div></section>
+    <section class="panel"><div class="scoreline"><div><div class="label">02 检查结果</div><div class="score" id="score">—</div></div><div class="grade" id="grade">等待检查</div></div><div class="meter"><span id="meter"></span></div><div id="results"></div><div class="checklist"><strong>发布前 10 项检查清单</strong><ul id="list"></ul></div><div class="actions"><button id="copy">复制检查结果</button><button id="clear">清空输入</button></div></section>
+  </main>
+  <section class="privacy"><strong>隐私说明：</strong>本工具没有后端、账号系统、统计脚本或外部接口。你输入的未公开游戏资料不会离开当前浏览器页面。</section>
+  <footer>STEAM STORE PAGE CHECKER LITE · 不保证通过 Steam 审核或提高销量 · 不提供人工代写</footer>
+  <script>
+    const vague=['immersive','unique','beautifully crafted','innovative','epic','stunning','unforgettable','rich world'];
+    const verbs=['build','rotate','manage','fight','explore','investigate','combine','escape','cook','trade','solve','craft','direct','defend','grow','design','redirect','reveal'];
+    const cases={
+      moth:['Mothlight Station','An immersive and unique puzzle adventure in a beautifully crafted world.',"Rotate abandoned rooms to redirect beams of moonlight. Reveal hidden passages, study objects left behind, and piece together the station's final night. A focused 2–3 hour mystery with no combat.",'Rotate rooms to reshape every puzzle\nFollow a wordless story told through light and sound\nFinish a focused mystery in 2–3 hours','Players who enjoy compact atmospheric puzzle adventures','Windows, macOS and Steam Deck'],
+      chef:['Orbit Kitchen','Cook together while gravity changes every 30 seconds.',"Coordinate with up to four players, pass ingredients across rotating rooms, and keep every dish on schedule. Each kitchen changes which wall is the floor, forcing the team to redesign its route mid-service.",'Cook in four-player online co-op\nRebuild your route when gravity shifts\nMaster 24 handcrafted kitchens','Friends who enjoy short, chaotic co-op sessions','Windows'],
+      colony:['Red Dune Ledger','Build a profitable colony on Mars.',"Manage oxygen, contracts, and worker morale across a fragile settlement. Trade water futures, expand pressurized districts, and decide which promises to break when the next dust storm arrives.",'Manage oxygen and morale\nNegotiate contracts with rival colonies\nExpand districts before each dust storm','Players who enjoy economic colony simulations','Windows and Linux']
+    };
+    const ids=['title','pitch','about','features','audience','platform'];
+    const el=id=>document.getElementById(id);let report='';
+    function test(){const title=el('title').value.trim(),pitch=el('pitch').value.trim(),about=el('about').value.trim(),features=el('features').value.split('\n').filter(Boolean),audience=el('audience').value.trim();const all=(pitch+' '+about+' '+features.join(' ')).toLowerCase();let score=100,rows=[];const add=(ok,name,msg,penalty)=>{if(!ok)score-=penalty;rows.push({ok,name,msg})};
+      add(title.length>1,'游戏名称','填写一个可识别的游戏名称。',8);
+      add(verbs.some(v=>pitch.toLowerCase().includes(v)),'玩家动作','一句话介绍需要一个玩家可以执行的明确动词。',18);
+      const found=vague.filter(v=>all.includes(v));add(found.length===0,'空泛形容词',found.length?'考虑替换：'+found.join('、'):'没有发现常见空泛表达。',Math.min(16,found.length*5));
+      add(pitch.length>=45&&pitch.length<=180,'一句话长度','建议控制在 45–180 个英文字符，目前 '+pitch.length+'。',10);
+      add(about.length>=180,'正文信息量','正文应至少说明核心循环、差异点和范围。',12);
+      add(features.length>=3&&features.length<=6,'功能点数量','建议保留 3–6 条功能点，目前 '+features.length+'。',10);
+      add(features.every(f=>verbs.some(v=>f.toLowerCase().includes(v))),'功能点收益','每条功能点尽量从玩家动作或结果开始。',12);
+      add(audience.length>12,'目标玩家','明确写出最适合哪类玩家。',8);
+      score=Math.max(0,score);el('score').textContent=score;el('grade').textContent=score>=85?'结构清楚，可继续润色':score>=65?'方向可用，先修复警告':'核心信息不足，建议重写开头';el('meter').style.width=score+'%';el('results').innerHTML=rows.map(r=>`<div class="result ${r.ok?'ok':'warn'}"><strong>${r.ok?'✓':'→'} ${r.name}</strong><p>${r.msg}</p></div>`).join('');const checks=['第一句说明游戏类型','第一句包含玩家动作','动作带来具体结果','差异点可由截图证明','避免空泛形容词','正文说明核心循环','正文说明范围或节奏','保留 3–6 条功能点','每条功能点写玩家收益','页面只有一个主要行动'];el('list').innerHTML=checks.map(x=>`<li>${x}</li>`).join('');report=`${title||'未命名游戏'} — Steam 商店页检查 ${score}/100\n`+rows.map(r=>`${r.ok?'✓':'→'} ${r.name}：${r.msg}`).join('\n');}
+    document.querySelectorAll('[data-case]').forEach(b=>b.addEventListener('click',()=>{cases[b.dataset.case].forEach((v,i)=>el(ids[i]).value=v);test()}));el('run').addEventListener('click',test);el('copy').addEventListener('click',async()=>{if(!report)test();await navigator.clipboard.writeText(report);el('copy').textContent='已复制';setTimeout(()=>el('copy').textContent='复制检查结果',1500)});el('clear').addEventListener('click',()=>{ids.forEach(id=>el(id).value='');el('score').textContent='—';el('grade').textContent='等待检查';el('meter').style.width='0';el('results').innerHTML='';el('list').innerHTML=''});test();
+  </script>
+</body>
+</html>
